@@ -1,0 +1,5 @@
+[
+    {"name": "build", "status": "failed", "duration": 31},
+    {"name": "test", "status": "passed", "duration": 12},
+    {"name": "deploy", "status": "skipped", "duration": 0}
+]
